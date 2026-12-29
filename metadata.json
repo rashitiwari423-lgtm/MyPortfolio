@@ -1,0 +1,6 @@
+{
+  "name": "Rashi's Sketchbook Portfolio",
+  "description": "A cute, interactive hand-drawn sketchbook portfolio where visitors explore Rashi Tiwari's illustrated rooms, projects, skills, achievements, and mailbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
